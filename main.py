@@ -7,8 +7,8 @@ so the entry can be tested locally.
 import os
 
 LINE = (
-    "Dave in IT reset it after I cried at the login screen during "
-    "payroll; he made it 'AskDave' and charges me a coffee per hint."
+    "My third lockout froze payroll, so IT Dave set my password to "
+    "'AskDave' and charges one coffee per reminder. I owe him four."
 )
 
 
